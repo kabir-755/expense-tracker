@@ -1,3 +1,5 @@
+![Tests](https://github.com/kabir-755/expense-tracker/actions/workflows/tests.yml/badge.svg)
+
 # Expense Tracker
 
 A command-line expense tracker written in Python. Log spending, import bank CSVs,
