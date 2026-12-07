@@ -1,0 +1,13 @@
+date,amount,category,description
+2026-10-02,45.30,groceries,Weekly groceries
+2026-10-05,12.99,entertainment,Streaming subscription
+2026-10-09,18.50,food,Pizza night
+2026-10-15,60.00,transport,Monthly bus pass
+2026-10-21,32.10,groceries,Groceries
+2026-11-01,9.75,food,Coffee and bagel
+2026-11-03,60.00,transport,Monthly bus pass
+2026-11-07,120.00,textbooks,Calculus textbook
+2026-11-12,55.20,groceries,Weekly groceries
+2026-11-14,25.00,entertainment,Movie and snacks
+2026-11-14,25.00,entertainment,Movie and snacks
+2026-11-20,not-a-number,food,Bad row on purpose
