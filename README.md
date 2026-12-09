@@ -30,6 +30,29 @@ python main.py budget groceries 150
 python main.py import sample_data/sample_bank.csv
 python main.py report --month 2026-11 --chart
 ```
+## Example output
+
+```
+$ python main.py import sample_data/sample_bank.csv
+Imported 10, skipped 1 duplicates and 1 invalid rows.
+
+$ python main.py budget groceries 50
+Budget for groceries set to $50.00/month.
+
+$ python main.py report --month 2026-11
+Spending summary for 2026-11
+----------------------------
+textbooks       $   120.00  (44.5%)
+transport       $    60.00  (22.2%)
+groceries       $    55.20  (20.4%)
+entertainment   $    25.00  ( 9.3%)
+food            $     9.75  ( 3.6%)
+----------------------------
+TOTAL           $   269.95
+
+Budget warnings:
+  ! groceries: $55.20 spent, limit $50.00 (over by $5.20)
+```
 
 ## Run tests
 ```bash
